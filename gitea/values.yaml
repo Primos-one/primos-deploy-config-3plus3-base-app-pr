@@ -1,0 +1,16 @@
+# Gitea Helm values for 3+3 base cluster
+gitea:
+  admin:
+    username: gitea_admin
+  config:
+    server:
+      DOMAIN: gitea.k3s.demo.local
+    service:
+      DISABLE_REGISTRATION: true
+    packages:
+      ENABLED: true
+  persistence:
+    enabled: true
+    size: 10Gi
+image:
+  tag: "1.25.4"
